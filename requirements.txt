@@ -1,7 +1,0 @@
-streamlit
-networkx
-qrcode[pil]
-pillow
-opencv-python-headless
-numpy
-streamlit-geolocation
