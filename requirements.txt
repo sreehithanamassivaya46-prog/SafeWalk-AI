@@ -1,0 +1,7 @@
+streamlit
+mesa>=3.3,<4
+networkx
+qrcode[pil]
+pillow
+opencv-python-headless
+numpy
